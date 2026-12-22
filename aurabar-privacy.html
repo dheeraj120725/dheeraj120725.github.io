@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — AuraBar: Emoji Battery &amp; Notch</title>
+  <style>
+    :root { --bg: #0f1018; --card: #181a28; --text: #eef0ff; --muted: #a9b0d0; --accent: #8b7cff; }
+    @media (prefers-color-scheme: light) {
+      :root { --bg: #f6f7ff; --card: #ffffff; --text: #171929; --muted: #555b7a; --accent: #5e4ae3; }
+    }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; }
+    main { max-width: 780px; margin: 40px auto; padding: 32px; background: var(--card); border-radius: 20px; box-shadow: 0 12px 40px rgba(0,0,0,0.12); }
+    h1, h2 { line-height: 1.25; }
+    h1 { margin-top: 0; }
+    h2 { margin-top: 28px; color: var(--accent); font-size: 1.18rem; }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); }
+    .meta { font-size: 0.9rem; color: var(--muted); margin-bottom: 24px; }
+    .badge { display: inline-block; padding: 4px 10px; border-radius: 999px; background: rgba(139,124,255,0.16); color: var(--accent); font-size: 0.82rem; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Zero Ads • Zero Tracking • 100% Free</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta"><strong>App:</strong> AuraBar: Emoji Battery &amp; Notch (<code>com.gdxai.aurabar</code>)<br/>
+    <strong>Developer:</strong> GdxAI<br/>
+    <strong>Effective Date:</strong> December 22, 2026<br/>
+    <strong>Contact:</strong> <a href="mailto:supportgdxai@gmail.com">supportgdxai@gmail.com</a></p>
+
+    <h2>1. Overview</h2>
+    <p>AuraBar respects your privacy. The app is designed to work <strong>100% offline</strong> on your device with <strong>no advertisements, no subscriptions, no analytics SDKs, and no third-party tracking</strong>. We do not collect, store, sell, or share any personal information.</p>
+
+    <h2>2. Data We Collect</h2>
+    <p><strong>None.</strong> All customizations you create (theme colors, battery emoji style, icon settings, stickers, companion pet preferences, and excluded apps list) are stored strictly locally on your device using Android DataStore and Room SQLite database. Uninstalling the app deletes this local data.</p>
+
+    <h2>3. Android Permissions &amp; Why They Are Used</h2>
+    <ul>
+      <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used strictly to render the custom status bar, notch cutout, decorative stickers, and floating screen buddy over other apps when you enable them.</li>
+      <li><strong>Accessibility Service (<code>BIND_ACCESSIBILITY_SERVICE</code> — Optional):</strong> Used <em>solely</em> to (a) position the custom visual status bar overlay reliably across system bars and (b) listen for foreground app package changes (<code>TYPE_WINDOW_STATE_CHANGED</code>) so the overlay can automatically hide when you open apps you chose to exclude (such as fullscreen video or games). <strong>AuraBar does NOT enable window-content retrieval, does NOT read screen text, keystrokes, passwords, or notifications, does NOT perform automated taps on your behalf, and NEVER transmits any accessibility event off your device.</strong></li>
+      <li><strong>Foreground Service (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Keeps the active status bar or floating screen buddy visible while displaying a persistent notification so you can pause or turn it off anytime.</li>
+      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used on Android 13+ solely for the active service control notification.</li>
+      <li><strong>Network / Wi-Fi / Phone State (Read-only status checks):</strong> Used locally to display real-time Wi-Fi, signal/data, hotspot, charging, airplane, and ringer icons inside your custom status bar. No network identifier or usage data leaves your device.</li>
+      <li><strong>Vibration (<code>VIBRATE</code>):</strong> Optional light haptic feedback inside the studio editor and interactive pet taps.</li>
+      <li><strong>Photo Picker:</strong> When you choose a custom background photo for your status bar, AuraBar uses Android's built-in system Photo Picker. It does <em>not</em> request broad gallery or storage permissions.</li>
+    </ul>
+
+    <h2>4. Third-Party Services &amp; Ads</h2>
+    <p>AuraBar contains <strong>no ad networks, no billing SDKs, no crash-reporting beacons, and no remote tracking libraries</strong>. You can export and import theme JSON files manually using Android's standard share sheet if you choose to share a preset with friends.</p>
+
+    <h2>5. Children's Privacy</h2>
+    <p>Because AuraBar does not collect any personal information from any user, it does not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction).</p>
+
+    <h2>6. Changes to This Policy</h2>
+    <p>If future versions introduce optional features that change data handling (for example, cloud theme sync), this Privacy Policy will be updated before those features go live, with the revised effective date shown above.</p>
+
+    <h2>7. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy or how AuraBar uses Android permissions, email us at <a href="mailto:supportgdxai@gmail.com">supportgdxai@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
