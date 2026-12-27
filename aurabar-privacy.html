@@ -23,34 +23,39 @@
 </head>
 <body>
   <main>
-    <span class="badge">Offline-First • No Tracking • No Ads</span>
+    <span class="badge">Free Forever • AdMob &amp; Firebase Privacy Notice</span>
     <h1>Privacy Policy</h1>
     <p class="meta"><strong>App:</strong> Emoji Battery: Icon &amp; Widget (<code>com.gdxai.aurabar</code>)<br/>
     <strong>Developer:</strong> GdxAI<br/>
-    <strong>Effective Date:</strong> December 22, 2026<br/>
+    <strong>Effective Date:</strong> December 27, 2026<br/>
     <strong>Support Email:</strong> <a href="mailto:supportgdxai@gmail.com">supportgdxai@gmail.com</a></p>
 
     <h2>1. Overview</h2>
-    <p>Emoji Battery: Icon &amp; Widget respects your privacy. The app works <strong>100% offline</strong> on your device with <strong>no advertisements, no in-app purchases, no analytics SDKs, and no third-party tracking</strong>. We do not collect, store, sell, or share any personal information.</p>
+    <p>Emoji Battery: Icon &amp; Widget respects your privacy. All customization features are available for free without subscriptions. Your status bar themes and settings remain stored locally on your device, while Google AdMob supports free app access and Google Firebase Analytics &amp; Crashlytics help us fix crashes and improve features.</p>
 
-    <h2>2. Data Stored Locally</h2>
-    <p><strong>No personal data is collected or transmitted.</strong> All customizations you create—including status bar colors, Auto Day/Night and Smart App Blend preferences, battery emoji styles, icon toggles, decorative stickers, companion pet settings, and custom saved themes—are stored strictly locally on your device using Android DataStore preferences and app-private storage. Uninstalling the app deletes this local data.</p>
+    <h2>2. Data Stored Locally &amp; SDK Telemetry</h2>
+    <p>All customizations you create—including status bar colors, Auto Day/Night and Smart App Blend preferences, battery emoji styles, icon toggles, decorative stickers, unlocked themes, widget settings, and custom saved themes—are stored locally on your device using Android DataStore preferences. Uninstalling the app deletes this local data.</p>
+    <p>To serve relevant ads (managed with Google's UMP GDPR consent flow where required) and detect crashes, <strong>Google AdMob</strong>, <strong>Firebase Analytics</strong>, and <strong>Firebase Crashlytics</strong> may process device identifiers (such as Android Advertising ID / <code>AD_ID</code> and Firebase App Instance ID), approximate IP-based region, device model, OS version, crash logs, and non-personal ad/feature interactions. We never collect names, phone numbers, messages, passwords, photos, or screen contents.</p>
 
     <h2>3. Android Permissions &amp; How They Are Used</h2>
     <ul>
-      <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used solely to display your user-enabled custom status bar pill, notch cutout, decorative stickers, and animated screen companion over other apps.</li>
-      <li><strong>Foreground Service (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>):</strong> Keeps your active visual overlay running reliably while showing an ongoing notification with Pause, Resume, and Stop controls.</li>
-      <li><strong>Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used on Android 13+ solely for the active overlay control notification.</li>
+      <li><strong>AccessibilityService API (<code>BIND_ACCESSIBILITY_SERVICE</code>):</strong> Used strictly as a visual status bar host to display your user-enabled custom emoji battery, notch style, and system icons cleanly at the top status bar position, and to listen only to app-switch events (<code>TYPE_WINDOW_STATE_CHANGED</code>) so Smart App Blend and Excluded Apps auto-hide work accurately. <code>canRetrieveWindowContent</code> is set to <code>false</code> — we never read screen text, messages, passwords, keystrokes, or personal data, and we never perform automated gestures or clicks.</li>
+      <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used optionally for decorative status bar stickers and compatibility on older Android versions.</li>
+      <li><strong>Foreground Service (<code>FOREGROUND_SERVICE_SPECIAL_USE</code>) &amp; Notifications (<code>POST_NOTIFICATIONS</code>):</strong> Used only when optional background overlay stickers run without Accessibility active.</li>
       <li><strong>Network, Wi-Fi &amp; Connectivity Status (<code>ACCESS_NETWORK_STATE</code>, <code>ACCESS_WIFI_STATE</code>):</strong> Checked locally on-device to show real-time Wi-Fi, cellular/5G, hotspot, Bluetooth, airplane, ringer, and battery charging indicators inside your custom status bar. No network identifiers or browsing activity ever leave your device.</li>
-      <li><strong>Vibration (<code>VIBRATE</code>):</strong> Optional light haptic feedback inside the studio editor and interactive pet taps.</li>
+      <li><strong>Vibration (<code>VIBRATE</code>):</strong> Optional light haptic feedback inside the studio editor.</li>
       <li><strong>Photo Picker:</strong> When you select a custom background photo for your status bar, Emoji Battery: Icon &amp; Widget uses Android's built-in system Photo Picker and stores a downscaled local copy in app-private files. Broad storage or gallery permissions are never requested.</li>
     </ul>
 
     <h2>4. Theme Export &amp; Sharing</h2>
     <p>You can manually export or import custom theme presets as JSON files using Android's standard share sheet (<code>FileProvider</code>). Sharing is completely user-initiated; Emoji Battery: Icon &amp; Widget never uploads themes or user files to any server.</p>
 
-    <h2>5. Third-Party Services &amp; Ads</h2>
-    <p>Emoji Battery: Icon &amp; Widget contains <strong>no ad networks, no billing SDKs, no crash-reporting beacons, and no remote tracking libraries</strong>.</p>
+    <h2>5. Third-Party Services &amp; Advertising</h2>
+    <p>Emoji Battery: Icon &amp; Widget contains <strong>no paid subscriptions</strong> and uses the following Google services solely for ads, analytics, and crash diagnostics, all encrypted in transit via HTTPS/TLS:</p>
+    <ul>
+      <li><strong>Google AdMob &amp; User Messaging Platform (UMP):</strong> Displays native cards, occasional transition (interstitial) ads, and user-initiated rewarded video ads inside the main app only (never over system status bar overlays and with zero sticky banners). Review the <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Privacy Terms</a>.</li>
+      <li><strong>Google Firebase Analytics &amp; Crashlytics:</strong> Aggregate feature analytics and crash reporting governed by the <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy Policy</a>.</li>
+    </ul>
 
     <h2>6. Children's Privacy</h2>
     <p>Because Emoji Battery: Icon &amp; Widget does not collect any personal information from any user, it does not knowingly collect personal information from children under 13 (or the applicable age in your jurisdiction).</p>
