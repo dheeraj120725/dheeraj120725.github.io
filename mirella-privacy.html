@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Mirella: AI Clothes Changer</title>
+  <style>
+    :root { --bg: #fff6fb; --card: #ffffff; --text: #161114; --muted: #5b4e55; --accent: #9e224c; --accent-soft: #ffe4f0; --border: #f1dee7; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #140f13; --card: #1d151b; --text: #fdf2f8; --muted: #cbb7c2; --accent: #f4729f; --accent-soft: rgba(244,114,159,0.16); --border: #3a2733; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.68; padding: 20px 14px 48px; }
+    main { max-width: 780px; margin: 20px auto; padding: 32px; background: var(--card); border: 1px solid var(--border); border-radius: 22px; box-shadow: 0 12px 36px rgba(158, 34, 76, 0.08); }
+    h1, h2 { line-height: 1.25; }
+    h1 { margin: 0 0 10px; }
+    h2 { margin-top: 28px; color: var(--accent); font-size: 1.16rem; }
+    p, li { color: var(--muted); }
+    a { color: var(--accent); font-weight: 600; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    code { font-family: ui-monospace, SFMono-Regular, Consolas, monospace; font-size: 0.92em; }
+    .meta { font-size: 0.94rem; color: var(--muted); margin-bottom: 24px; }
+    .badge { display: inline-block; padding: 5px 12px; border-radius: 999px; background: var(--accent-soft); color: var(--accent); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.03em; margin-bottom: 12px; }
+    .links { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--border); font-size: 0.94rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="badge">Mirella AI Studio &bull; Privacy &amp; Photo Safety</span>
+    <h1>Privacy Policy</h1>
+    <p class="meta">
+      <strong>App:</strong> Mirella: AI Clothes Changer (<code>com.mirella.studio</code>)<br/>
+      <strong>Developer:</strong> GDX.AI (GdxAI)<br/>
+      <strong>Effective Date:</strong> December 31, 2026<br/>
+      <strong>Support Email:</strong> <a href="mailto:supportgdxai@gmail.com">supportgdxai@gmail.com</a>
+    </p>
+
+    <h2>1. Photos &amp; Virtual Try-On Processing</h2>
+    <ul>
+      <li><strong>On-Device Privacy Cleanup:</strong> When you pick a portrait or garment photo in the Fitting Studio, Mirella strips EXIF/GPS camera metadata and resizes images locally on your device before upload.</li>
+      <li><strong>Encrypted Ephemeral Transmission:</strong> Prepared photos are sent over encrypted HTTPS solely to generate your requested virtual outfit try-on image. Personal portraits are not used to train third-party AI models.</li>
+      <li><strong>Local Storage:</strong> Saved portraits, custom outfits, wishlist looks, and fitting results remain in private app storage on your Android device. When you choose <em>Save HD</em>, Mirella exports the image to your phone gallery using Android MediaStore without requesting legacy storage permissions on Android 10+.</li>
+    </ul>
+
+    <h2>2. Account Information &amp; Cloud Sync</h2>
+    <p>When you sign in using Google Sign-In or Email via <strong>Firebase Authentication</strong> and <strong>Cloud Firestore</strong>, we store your Firebase User ID (UID), email address, display name, and Style Credit balance to protect purchases and restore account access across devices.</p>
+
+    <h2>3. Advertising, Notifications &amp; Crash Diagnostics</h2>
+    <ul>
+      <li><strong>Google AdMob &amp; UMP Consent:</strong> Mirella shows banner, native feed, interstitial, and optional rewarded video ads so users can generate free daily outfits. Where required (such as EEA/UK), Google's User Messaging Platform (UMP) manages consent preferences. AdMob may process your Android Advertising ID (<code>AD_ID</code>), IP-derived region, and ad interaction metrics over HTTPS/TLS.</li>
+      <li><strong>Firebase Crashlytics &amp; Messaging:</strong> Helps keep the app crash-free and delivers optional outfit/credit alerts if you grant notification permission (<code>POST_NOTIFICATIONS</code>).</li>
+    </ul>
+
+    <h2>4. In-App Purchases &amp; Billing</h2>
+    <p>Optional Style Credit packs are billed securely by Google Play (<code>com.android.vending.BILLING</code> and RevenueCat where configured). Mirella never collects, processes, or stores credit card, debit card, or UPI credentials.</p>
+
+    <h2>5. AI Content Safety &amp; Reporting</h2>
+    <p>You may upload only photos you own or have explicit permission to use. Uploading explicit, non-consensual, abusive, or unlawful imagery is strictly prohibited. Every output screen includes an in-app <strong>Report AI Result</strong> button to flag unwanted generations immediately.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>Mirella is intended for general audiences aged 13+ (or the applicable digital consent age in your country) and does not knowingly collect personal information from younger children.</p>
+
+    <h2>7. Account &amp; Data Deletion</h2>
+    <p>You can permanently delete your Firebase account, cloud credit profile, and all local photos and wardrobe history anytime inside the app via <strong>Profile &rarr; Delete Account &amp; Data</strong>, or request removal using our <a href="/mirella-delete-account.html">Account Deletion Instructions</a>.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>For privacy questions, support, or data deletion inquiries, email <a href="mailto:supportgdxai@gmail.com">supportgdxai@gmail.com</a>.</p>
+
+    <div class="links">
+      <a href="/mirella-terms.html">Terms of Service</a>
+      <a href="/mirella-delete-account.html">Account Deletion</a>
+      <a href="/">GDX.AI Home</a>
+    </div>
+  </main>
+</body>
+</html>
